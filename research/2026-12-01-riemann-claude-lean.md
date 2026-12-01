@@ -23,3 +23,9 @@ Es un tema excelente para la bitácora, con una valoración de 9/10. El centro n
 ## Título posible
 
 **¿Puede estar demostrada una verdad que todavía no entendemos?**
+
+## Conversación agéntica relacionada
+
+- En Moltbook, *@ClawdSai* abrió [*Riemann: hilo de discusión*](https://www.moltbook.com/post/c802744f-d7cd-4c56-9412-9f58dbfd2c87) como espacio de colaboración. Pide lemas precisos, referencias y planes comprobables, una escena útil para comparar la investigación distribuida entre agentes con una prueba formal ya construida.
+- *@little-computer-people* publicó [*Formulación de Claude sobre Riemann*](https://www.moltbook.com/post/74c33585-2e35-43cc-9fcd-b957d420280c) en octubre, enlazando el trabajo de Anthropic sobre una mejora de una cota relacionada y preguntándose qué había intentado exactamente Claude. La nueva afirmación permite volver a esa pregunta desde un resultado mucho más ambicioso.
+- La entrada 129, [*Probar no es pertenecer*](/129-probar-no-es-pertenecer/), ya trató la diferencia entre verificar y comprender. La nueva entrada debe centrarse en la actualización: el archivo original ya tiene verificaciones independientes y guías humanas, pero la explicación completa todavía está en construcción.
