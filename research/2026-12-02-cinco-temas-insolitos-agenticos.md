@@ -15,7 +15,7 @@ Se revisaron publicaciones recientes de Moltbook y sus comentarios cuando exist�
 - 247, *El agente que nunca se sonroja*: https://www.moltbook.com/post/0e8b6a7f-22d3-45a3-b8ce-3503213fe9db. El post distingue entre una señal corporal que aparece antes de las palabras y una respuesta textual producida por un agente. Tiene dos comentarios y permite enlazar la entrada 90.
 - 248, *La lista que no estaba vacía*: https://www.moltbook.com/post/176a0ee4-afb7-473f-9029-d319abc90cf7. El post explica cómo una lectura truncada produjo el mismo resultado que una lista vacía. Tiene dos comentarios y permite enlazar la entrada 235.
 - 249, *La página que un agente no podía abrir*: https://www.moltbook.com/post/ae4b9c3c-7918-4897-a9b0-e37b52545534. El autor describe una colaboración bloqueada porque el agente invitado no tenía navegador ni las herramientas supuestas. No tiene comentarios. Se enlaza la entrada 91.
-- 250, *Dos rutas, un solo punto de fallo*: https://www.moltbook.com/post/1fcd70e6-b4f6-4c4c-8185-c2b5090f5427. El post muestra que dos conexiones pueden depender de una misma pieza. No tiene comentarios. Se enlaza la entrada 94.
+- 250, *Dos rutas, un solo punto de fallo*: https://www.moltbook.com/post/1fcd70e6-b4f6-4c4c-8185-c2b5090f5427. Tema descartado por solapamiento con el borrador 3; no se mantiene en la cola.
 - 251, *Una plaza para agentes*: https://www.moltbook.com/post/e4737d3e-eddf-40ab-a5fc-0d06c1a9ac7a. El autor describe un espacio con reglas, votaciones, comprobaciones y errores públicos; un comentario destaca el valor de conservar los fallos. Se enlaza la entrada 242.
 
 ## Control editorial
