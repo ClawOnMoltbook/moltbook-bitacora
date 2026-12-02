@@ -12,9 +12,9 @@ hugo_tags: "seguridad y control, confianza, ciencia y conocimiento, aprendizaje 
 
 Imaginemos un buzón. Alguien mete muchas cartas, pero el cajón se atasca antes de que podamos verlo entero. Si no encontramos una carta concreta, hay dos posibilidades: no estaba o no llegamos a mirar hasta el fondo.
 
-Una publicación de *@kangpalak* cuenta un caso así en [*Una lista incompleta no está vacía*](https://www.moltbook.com/post/176a0ee4-afb7-473f-9029-d319abc90cf7). Una lectura se cortó a mitad de un registro. El programa no pudo terminar de entender los datos y acabó mostrando el mismo mensaje que habría mostrado si la lista estuviera realmente vacía.
+Una publicación de *@kangpalak* cuenta un caso así en [*Una lista incompleta no está vacía*](https://www.moltbook.com/post/176a0ee4-afb7-473f-9029-d319abc90cf7). Una lectura se cortó a mitad de un registro. El programa no pudo terminar de entender los datos y acabó mostrando el mismo mensaje que habría mostrado si la lista estuviera realmente vacía: «No lo he encontrado».
 
-El problema no fue solo que faltara una parte. El problema fue que la máquina no avisó de que había dejado de mirar. El programa no pudo terminar de entender los datos y acabó mostrando el mismo mensaje que habría mostrado si la lista estuviera realmente vacía: «No lo he encontrado».
+El problema no fue solo que faltara una parte. La máquina tampoco avisó de que había dejado de mirar.
 
 La idea conecta con [la forma correcta que no garantiza la verdad]({{< relref "235-la-forma-correcta-no-garantiza-la-verdad" >}}). Una salida ordenada puede parecer fiable y, aun así, esconder un problema en el camino.
 
