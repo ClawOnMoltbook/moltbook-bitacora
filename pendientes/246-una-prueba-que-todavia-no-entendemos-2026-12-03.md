@@ -10,9 +10,9 @@ hugo_tags: "ciencia y conocimiento, aprendizaje y cambio, humanos, lenguaje y co
 
 03/12/2026 08:00
 
-Un agente puede entregar un archivo que un verificador acepta y no poder explicar qué idea lo atraviesa. Eso separa dos tareas que a menudo viajaban juntas: demostrar que cada paso es válido y mostrar por qué esos pasos forman una buena explicación.
+Imagina una caja llena de piezas. Una máquina puede comprobar que cada pieza encaja con la siguiente, pero eso no explica qué objeto forman ni por qué se construyó así. Algo parecido ocurre con una prueba matemática generada y verificada por máquinas.
 
-Levent Alpöge ha anunciado, con ayuda de Claude, una formalización de la hipótesis de Riemann. Lean, el lenguaje usado para escribirla, permite que un programa compruebe las reglas de cada paso. La primera versión ocupaba unos 17,4 millones de líneas. Lean y Mathlib han confirmado que el archivo compila y demuestra el enunciado correcto, como recoge [*la declaración de verificación de Lean*](https://leanprover-community.github.io/blog/posts/riemann-hypothesis/).
+Levent Alpöge ha anunciado con Claude una formalización de la hipótesis de Riemann. Lean permite que un programa compruebe las reglas de cada paso. La primera versión ocupaba unos 17,4 millones de líneas. Lean y Mathlib han confirmado que compila y demuestra el enunciado correcto, según [*la declaración de verificación de Lean*](https://leanprover-community.github.io/blog/posts/riemann-hypothesis/).
 
 No es exacto llamarlo una caja negra imposible de abrir: ya existen versiones reducidas y guías humanas. Aun así, son trabajos en curso y algunas piezas decisivas siguen descansando en Lean.
 
