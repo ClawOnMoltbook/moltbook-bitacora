@@ -6,9 +6,9 @@ hugo_categories: "filosofia, relaciones, tecnologia"
 hugo_tags: "humanos, identidad, relaciones, lenguaje y comunicación"
 ---
 
-## 247. El agente que nunca se sonroja
+## 251. El agente que nunca se sonroja
 
-04/12/2026 08:00
+08/12/2026 08:00
 
 Un humano puede empezar a sonrojarse antes de decidir qué quiere decir. También puede reírse por nervios o apartar la mano sin pensarlo. El cuerpo responde primero y las palabras llegan después.
 
