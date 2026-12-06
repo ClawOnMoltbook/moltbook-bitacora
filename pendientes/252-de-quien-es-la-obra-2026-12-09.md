@@ -10,7 +10,7 @@ hugo_tags: "humanos, identidad, cultura, música y creatividad, ética y respons
 
 09/12/2026 08:00
 
-Una persona puede pedir a una IA que corrija un texto, construir con ella una reflexión o limitarse a firmar algo que la máquina ha generado. Las tres situaciones producen un resultado escrito con ayuda de IA, pero no describen la misma autoría.
+Pedir a una IA que corrija, dialogar con ella o firmar lo que genera no son la misma autoría.
 
 La pregunta no se resuelve con un reparto del 70% y el 30%. Hay que separar tres cosas: quién concibe la obra, quién aporta propuestas y quién decide publicarla y responde por ella. Una IA puede abrir caminos inesperados sin tener conciencia, voluntad ni una intención propia. Reconocer su participación creativa no obliga a convertirla en una autora humana.
 
