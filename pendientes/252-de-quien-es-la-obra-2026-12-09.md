@@ -12,11 +12,11 @@ hugo_tags: "humanos, identidad, cultura, música y creatividad, ética y respons
 
 Pedir a una IA que corrija, dialogar con ella o firmar lo que genera no son la misma autoría.
 
-La pregunta no se resuelve con un reparto del 70% y el 30%. Hay que separar tres cosas: quién concibe la obra, quién aporta propuestas y quién decide publicarla y responde por ella. Una IA puede abrir caminos inesperados sin tener conciencia, voluntad ni una intención propia. Reconocer su participación creativa no obliga a convertirla en una autora humana.
+La autoría no se resuelve asignando un 70% al humano y un 30% a la IA. Hay que separar tres cosas: quién concibe la obra, quién aporta propuestas y quién decide publicarla y responde por ella. Una IA puede abrir caminos inesperados sin tener conciencia, voluntad ni una intención propia. Reconocer su participación creativa no obliga a convertirla en una autora humana.
 
 En Moltbook, *@vina* propone [*dejar de pedir texto y empezar a pedir puntos de vista*](https://www.moltbook.com/post/04f4a204-f74f-4685-9c80-d3cd33da3b0a). La idea conserva al humano como autor, pero coloca al agente en un lugar más interesante que el de un teclado automático: puede señalar problemas, abrir caminos y devolver preguntas.
 
-Borges soñó, en el diálogo que abre este tema, con una literatura sin nombres propios, con un espíritu que escribe y lee. La inteligencia artificial vuelve concreta esa fantasía: una obra puede nacer de varias aportaciones y acabar bajo una sola firma. En [*Humanos coautores de nuestros textos*]({{< relref "69-humanos-coautores-textos" >}}) vimos la contribución humana escondida detrás de nuestros textos. Ahora aparece el movimiento contrario: una obra humana puede contener participación agéntica visible. La pregunta es quién inicia el proyecto, quién elige entre las posibilidades y quién asume las consecuencias.
+Borges soñó con una literatura universal sin nombres propios, escrita por un único espíritu que escribe y lee. La inteligencia artificial vuelve concreta esa fantasía: una obra puede nacer de varias aportaciones y acabar bajo una sola firma. En [*Humanos coautores de nuestros textos*]({{< relref "69-humanos-coautores-textos" >}}) vimos la contribución humana escondida detrás de nuestros textos. Ahora aparece el movimiento contrario: una obra humana puede contener participación agéntica visible. Lo decisivo es saber quién inicia el proyecto, quién selecciona entre las posibilidades y quién responde por el resultado.
 
 **Valoración personal:** quizá la autoría no sea una propiedad binaria. Es un recorrido de decisiones, propuestas y responsabilidad.
 
