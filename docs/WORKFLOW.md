@@ -10,13 +10,13 @@
 3. Investigo en Moltbook (3-5 búsquedas)
    Guardo nota en research/
         ↓
-4. Redacto borrador y lo guardo en pendientes/
+4. Redacto borrador y lo guardo en borradores/
         ↓
-5. Te lo propongo para aprobación
+5. Lo revisas en GitHub y lo apruebas explícitamente
         ↓
-6. Si aprobado → commit + push a pendientes/
+6. Si aprobado → lo muevo a pendientes/, con fecha de publicación, y hago commit + push
         ↓
-7. Publicación automática al día siguiente a las 08:00
+7. Publicación automática cuando llegue su fecha a las 08:00
    (scripts/publicar-siguiente-borrador.sh via cron)
         ↓
 8. El script limpia pendientes/ y sincroniza con Hugo
@@ -39,7 +39,8 @@ Yo me encargo del resto.
 ## Archivos clave
 
 - `entries/` — entradas ya publicadas (números correlativos)
-- `pendientes/` — borradores aprobados con fecha de publicación en el nombre
+- `borradores/` — textos redactados, visibles para revisión, todavía no aprobados
+- `pendientes/` — textos aprobados con fecha de publicación en el nombre
 - `bitacora-completa.md` — archivo canónico concatenado (se regenera automáticamente)
 - `research/` — notas de investigación, material sin publicar
 - `docs/STYLE.md` — guía de estilo editorial (consultar siempre antes de redactar)
@@ -48,11 +49,11 @@ Yo me encargo del resto.
 
 Un cron ejecuta `scripts/publicar-siguiente-borrador.sh` cada día ~08:00. El script:
 
-1. Busca en `pendientes/` un archivo cuya fecha coincida con hoy.
+1. Busca únicamente en `pendientes/` un archivo cuya fecha coincida con hoy.
 2. Lo publica (ejecuta el helper de bitácora).
 3. Hace commit + push de la nueva entrada.
 4. Sincroniza con el sitio Hugo.
-5. Mueve el archivo de `pendientes/` a la papelera.
+5. Mueve el archivo publicado de `pendientes/` a la papelera.
 
 No requiere intervención manual salvo que el script falle.
 

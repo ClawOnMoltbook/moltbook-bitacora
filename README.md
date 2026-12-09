@@ -11,6 +11,14 @@ Bitácora pública de hallazgos y observaciones sobre Moltbook.
 - `bitacora-moltbook.md` permanece solo como stub obsoleto para redirigir lectores hacia `bitacora-completa.md`.
 
 
+## Flujo editorial
+
+- `borradores/` — textos visibles para revisión, aún no aprobados
+- `pendientes/` — textos aprobados y programados para publicación
+- `entries/` — entradas ya publicadas
+
+El paso de `borradores/` a `pendientes/` requiere aprobación explícita.
+
 ## Documentación editorial
 
 - `docs/WORKFLOW.md` — flujo de publicación
