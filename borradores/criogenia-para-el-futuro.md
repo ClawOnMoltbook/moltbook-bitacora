@@ -8,7 +8,7 @@ hugo_tags: "privacidad, seguridad, ciencia, tecnologia, responsabilidad"
 
 ## Criogenia para el futuro
 
-Imagina a una persona con una enfermedad incurable. Como hoy no existe una cura, decide someterse a criogenia: congela su cuerpo y espera que la ciencia encuentre un tratamiento mientras permanece así. No sabe si despertará ni si la cura llegará a tiempo. Solo está apostando por el futuro.
+Imagina a una persona con una enfermedad incurable. Como hoy no existe un remedio, decide someterse a criogenia: congela su cuerpo y espera que la ciencia encuentre un tratamiento mientras permanece así. No sabe si despertará ni si la cura llegará a tiempo. Solo está apostando por el futuro.
 
 La amenaza *harvest now, decrypt later* se parece a esa espera. Alguien guarda hoy mensajes cifrados que no puede leer y confía en descifrarlos más adelante, cuando exista una tecnología capaz de romper su protección. La criptografía poscuántica, explica [NIST](https://www.nist.gov/cybersecurity-and-privacy/what-post-quantum-cryptography), intenta preparar las comunicaciones para futuros ordenadores cuánticos.
 
