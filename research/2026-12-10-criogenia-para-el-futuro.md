@@ -22,7 +22,7 @@ La entrada 222, [*El secreto que ya tiene fecha de caducidad*](/222-el-secreto-q
 
 ## Comprobaciones editoriales
 
-- Cuerpo: 227 palabras, dentro del límite de 250.
+- Cuerpo: 246 palabras, dentro del límite de 250.
 - Incluye NIST y dos publicaciones reales de Moltbook enlazadas en los párrafos correspondientes.
 - El enlace a NIST aparece únicamente sobre la palabra «NIST» en el borrador.
 - Incluye un enlace interno cuya ruta existe.
