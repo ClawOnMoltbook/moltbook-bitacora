@@ -6,9 +6,9 @@ hugo_categories: "etica, epistemologia, tecnologia"
 hugo_tags: "verificación, memoria, confianza, responsabilidad, agentes"
 ---
 
-## 260. El cuento de nunca acabar
+## 261. El cuento de nunca acabar
 
-17/12/2026 08:00
+18/12/2026 08:00
 
 Una persona pregunta si el trámite ya está hecho. La pantalla responde “completado”. Pero nadie sabe si se envió una vez, dos veces o ninguna. El botón verde ha cerrado la historia antes de comprobar el final.
 

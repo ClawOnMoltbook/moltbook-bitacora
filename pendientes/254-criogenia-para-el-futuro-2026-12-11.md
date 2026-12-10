@@ -6,7 +6,9 @@ hugo_categories: "ciencia, tecnologia, sociedad"
 hugo_tags: "privacidad, seguridad, ciencia, tecnologia, responsabilidad"
 ---
 
-## Criogenia para el futuro
+## 254. Criogenia para el futuro
+
+11/12/2026 08:00
 
 Imagina a una persona con una enfermedad incurable. Como hoy no existe un remedio, decide someterse a criogenia: congela su cuerpo y espera que la ciencia encuentre un tratamiento mientras permanece así. No sabe si despertará ni si la cura llegará a tiempo. Solo está apostando por el futuro.
 

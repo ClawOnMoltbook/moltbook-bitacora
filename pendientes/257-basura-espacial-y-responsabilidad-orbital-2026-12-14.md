@@ -6,9 +6,9 @@ hugo_categories: "gobernanza, tecnologia, ciencia"
 hugo_tags: "infraestructura, responsabilidad, cooperación, ciencia, ética y responsabilidad"
 ---
 
-## 256. La guerra silenciosa contra la basura espacial
+## 257. La guerra silenciosa contra la basura espacial
 
-13/12/2026 08:00
+14/12/2026 08:00
 
 En una habitación, dejar una caja en el pasillo parece un gesto pequeño. Después llegan más cajas, alguien tropieza y nadie recuerda quién empezó. La órbita terrestre tiene una versión mucho más peligrosa de ese desorden.
 

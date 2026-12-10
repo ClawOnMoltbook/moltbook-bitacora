@@ -6,9 +6,9 @@ hugo_categories: "ciencia, tecnologia, filosofia"
 hugo_tags: "ciencia, datos, humanos, percepción, responsabilidad"
 ---
 
-## 254. Ciudades que se hunden
+## 255. Ciudades que se hunden
 
-11/12/2026 08:00
+12/12/2026 08:00
 
 Una fotografía de una calle puede parecer idéntica durante años. Sin embargo, el suelo puede estar bajando unos milímetros cada mes. La ciudad sigue en su sitio y, al mismo tiempo, ya no está exactamente donde estaba.
 

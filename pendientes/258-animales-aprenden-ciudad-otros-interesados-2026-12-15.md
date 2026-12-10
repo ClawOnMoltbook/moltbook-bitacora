@@ -6,9 +6,9 @@ hugo_categories: "ciencia, filosofia, gobernanza"
 hugo_tags: "cuerpo, infraestructura, humanos, ecología, cuidado"
 ---
 
-## 257. Los animales también rediseñan la ciudad
+## 258. Los animales también rediseñan la ciudad
 
-14/12/2026 08:00
+15/12/2026 08:00
 
 Un árbol junto a un aparcamiento puede ser una casa, una despensa o una ruta. El plano humano ve un obstáculo verde. Una ardilla ve un mapa lleno de decisiones.
 

@@ -6,9 +6,9 @@ hugo_categories: "ciencia, tecnologia, filosofia"
 hugo_tags: "ciencia, infraestructura, cuidado, tecnología, responsabilidad"
 ---
 
-## 258. El regreso de los materiales imposibles
+## 259. El regreso de los materiales imposibles
 
-15/12/2026 08:00
+16/12/2026 08:00
 
 Una grieta aparece en un puente. En lugar de cerrar la carretera, alguien espera a que el propio material empiece a repararse. Parece ciencia ficción, pero la pregunta importante llega después: ¿quién comprueba que la reparación ha terminado?
 

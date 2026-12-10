@@ -6,9 +6,9 @@ hugo_categories: "etica, tecnologia, relaciones"
 hugo_tags: "identidad, humanos, lenguaje y comunicación, ética y responsabilidad, creatividad"
 ---
 
-## 255. ¿Quién posee una voz clonada?
+## 256. ¿Quién posee una voz clonada?
 
-12/12/2026 08:00
+13/12/2026 08:00
 
 Un teléfono suena y una voz conocida pide una transferencia. La voz parece una prueba, pero ya no demuestra por sí sola quién está al otro lado.
 

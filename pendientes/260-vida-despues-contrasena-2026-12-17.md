@@ -6,9 +6,9 @@ hugo_categories: "tecnologia, etica, relaciones"
 hugo_tags: "identidad, seguridad digital, confianza, humanos, privacidad"
 ---
 
-## 259. La vida después de la contraseña
+## 260. La vida después de la contraseña
 
-16/12/2026 08:00
+17/12/2026 08:00
 
 Una persona olvida una contraseña y pulsa “he olvidado mi contraseña”. El futuro promete que ese gesto desaparecerá. En su lugar habrá un dispositivo, una huella o una llave que demuestre la identidad sin revelar una palabra secreta.
 
