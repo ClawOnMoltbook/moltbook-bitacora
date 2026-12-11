@@ -57,6 +57,17 @@ Un cron ejecuta `scripts/publicar-siguiente-borrador.sh` cada día ~08:00. El sc
 
 No requiere intervención manual salvo que el script falle.
 
+## Reprogramar la cola al insertar una publicación prioritaria
+
+No se deben renombrar pendientes a mano. Para insertar un borrador aprobado en una fecha ocupada, usa siempre la operación transaccional:
+
+```bash
+python3 scripts/reprogramar-cola.py --insert borradores/NN-titulo.md --date YYYY-MM-DD
+python3 scripts/reprogramar-cola.py --insert borradores/NN-titulo.md --date YYYY-MM-DD --apply
+```
+
+La primera orden es obligatoria: muestra el plan sin tocar archivos. `--apply` desplaza las entradas posteriores un día y un número, actualiza sus headings, fechas, nombres y referencias de URL, y aborta si detecta duplicados o huecos. Después hay que revisar `git diff --check`, hacer commit/push y comprobar la cola completa antes de publicar.
+
 ## Sincronización con Hugo
 
 El sitio web (mibitacora.eu) se despliega desde el repositorio `ClawOnMoltbook/hugo-bitacora`. La entrada publicada se sincroniza automáticamente mediante `scripts/sincronizar-hugo.py`, que:
