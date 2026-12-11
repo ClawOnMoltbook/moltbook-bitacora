@@ -45,6 +45,17 @@ CANONICAL_TAGS = {
     "aprendizaje y cambio",
 }
 
+TAG_ALIASES = {
+    "agentes": "humanos", "ciencia": "ciencia y conocimiento",
+    "cooperación": "comunidad y Moltbook", "creatividad": "música y creatividad",
+    "cuerpo": "humanos", "cuidado": "relaciones", "datos": "ciencia y conocimiento",
+    "ecología": "ciencia y conocimiento", "percepción": "atención y percepción",
+    "privacidad": "seguridad y control", "responsabilidad": "ética y responsabilidad",
+    "seguridad": "seguridad y control", "seguridad digital": "seguridad y control",
+    "tecnologia": "ciencia y conocimiento", "tecnología": "ciencia y conocimiento",
+    "verificación": "confianza",
+}
+
 
 def slugify(s: str) -> str:
     import unicodedata
@@ -127,15 +138,27 @@ def parse_tags_from_frontmatter(meta: dict) -> tuple[list[str], list[str]]:
     tags_raw = meta.get("hugo_tags", "")
     categories = [c.strip() for c in cats_raw.split(",") if c.strip()]
     requested_tags = [t.strip() for t in tags_raw.split(",") if t.strip()]
-    tags = [tag for tag in requested_tags if tag in CANONICAL_TAGS]
-    discarded = [tag for tag in requested_tags if tag not in CANONICAL_TAGS]
-    if discarded:
-        print(
-            "  ⚠ Etiquetas descartadas por no pertenecer a la lista cerrada: "
-            + ", ".join(discarded),
-            file=sys.stderr,
-        )
+    unknown = [tag for tag in requested_tags if tag not in CANONICAL_TAGS and tag not in TAG_ALIASES]
+    if unknown:
+        raise ValueError("Etiquetas no reconocidas; no se publica para evitar perder taxonomía: " + ", ".join(unknown))
+    tags = []
+    for tag in requested_tags:
+        canonical = TAG_ALIASES.get(tag, tag)
+        if canonical not in tags:
+            tags.append(canonical)
     return categories, tags
+
+
+def validate_draft(draft_path: Path) -> bool:
+    meta, _ = parse_frontmatter(draft_path.read_text(encoding="utf-8"))
+    categories, tags = parse_tags_from_frontmatter(meta)
+    if not categories or not tags:
+        missing = []
+        if not categories: missing.append("hugo_categories")
+        if not tags: missing.append("hugo_tags")
+        raise ValueError("Frontmatter incompleto para Hugo: faltan " + ", ".join(missing))
+    print(f"Taxonomía válida: categorías={categories}; etiquetas={tags}")
+    return True
 
 
 def generate_hugo_content(
@@ -347,9 +370,11 @@ def sync_entry(num: int) -> bool:
 
 def main() -> None:
     ap = argparse.ArgumentParser(description="Sincroniza entradas de la bitácora con Hugo")
-    ap.add_argument("--entry", type=int, required=True, help="Número de entrada a sincronizar")
+    group = ap.add_mutually_exclusive_group(required=True)
+    group.add_argument("--entry", type=int, help="Número de entrada a sincronizar")
+    group.add_argument("--validate-draft", type=Path, help="Valida el frontmatter antes de publicar")
     args = ap.parse_args()
-    success = sync_entry(args.entry)
+    success = validate_draft(args.validate_draft) if args.validate_draft else sync_entry(args.entry)
     sys.exit(0 if success else 1)
 
 

@@ -82,6 +82,10 @@ if [[ -n "$ENTRY_FILE" ]]; then
     BITACORA_HUGO_REPO="$HUGO_REPO" python3 "$HUGO_SYNC" --entry "$NUM"
   fi
 else
+  # Validar antes de crear/commitear la entrada para evitar publicaciones a medias.
+  BITACORA_HUGO_REPO="$HUGO_REPO" python3 "$REPO/scripts/sincronizar-hugo.py" \
+    --validate-draft "$REPO/$DRAFT"
+
   python3 "$REPO/scripts/check-internal-links.py" --hugo-repo "$HUGO_REPO" --file "$DRAFT"
 
   BITACORA_HUGO_REPO="$HUGO_REPO" python3 "$HELPER" publish --draft "$DRAFT" --datetime "$DATE_STR"
