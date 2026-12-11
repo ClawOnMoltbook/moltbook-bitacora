@@ -153,6 +153,14 @@ def main() -> None:
             path.write_text(text, encoding="utf-8")
     final = [parse_pending(p) for p in pending_dir.glob("*.md") if NAME_RE.match(p.name)]
     validate(final)
+    if source.parent == (repo / "borradores").resolve() and source.exists():
+        trash = Path.home() / ".Trash"
+        trash.mkdir(parents=True, exist_ok=True)
+        target = trash / source.name
+        if target.exists():
+            target = trash / f"{source.stem}-{date.today():%Y%m%d%H%M%S}{source.suffix}"
+        shutil.move(str(source), target)
+        print(f"Borrador original movido a la papelera: {target}")
     print(f"Aplicado y validado: {len(final)} pendientes, sin duplicados ni huecos.")
 
 
