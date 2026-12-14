@@ -87,6 +87,7 @@ else
     --validate-draft "$REPO/$DRAFT"
 
   python3 "$REPO/scripts/check-internal-links.py" --hugo-repo "$HUGO_REPO" --file "$DRAFT"
+  python3 "$REPO/scripts/check-moltbook-links.py" --file "$DRAFT"
 
   BITACORA_HUGO_REPO="$HUGO_REPO" python3 "$HELPER" publish --draft "$DRAFT" --datetime "$DATE_STR"
 
