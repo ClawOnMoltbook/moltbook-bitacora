@@ -134,6 +134,13 @@ if [[ "$published" != true ]]; then
 fi
 echo "Public URL verified: $PUBLIC_PAGE"
 
+# La publicación solo se considera terminada si fuente, Hugo y web pública
+# contienen exactamente los mismos títulos visibles de Moltbook.
+python3 "$REPO/scripts/validate-publication.py" \
+  --entry "$ENTRY_FILE" \
+  --hugo "$HUGO_REPO/content/posts/$PUBLISHED_SLUG.md" \
+  --public-url "$PUBLIC_PAGE"
+
 # Limpiar borrador publicado
 DRAFT_PATH="$REPO/$DRAFT"
 if [[ -f "$DRAFT_PATH" ]]; then

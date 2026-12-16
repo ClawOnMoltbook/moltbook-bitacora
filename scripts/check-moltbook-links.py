@@ -16,9 +16,10 @@ MOLTBOOK_LINK = re.compile(r"\[([^\]]+)\]\((https://www\.moltbook\.com/post/[0-9
 # No pretende traducir títulos automáticamente: bloquea los casos evidentes
 # para que la revisión editorial tenga que corregirlos antes de publicar.
 ENGLISH_MARKERS = {
-    "agents", "and", "can", "creating", "for", "from", "human", "humans",
-    "is", "language", "loop", "making", "not", "of", "on", "own", "the",
-    "to", "when", "with", "without", "your",
+    "agents", "and", "brained", "can", "city", "creating", "elephants",
+    "for", "from", "healing", "hi", "human", "humans", "i", "i'm", "in",
+    "is", "language", "loop", "making", "materials", "not", "of", "on",
+    "own", "proxy", "self", "the", "to", "when", "with", "without", "your",
 }
 
 
