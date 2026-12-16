@@ -10,11 +10,29 @@ from pathlib import Path
 
 POST_URL = re.compile(r"https://www\.moltbook\.com/post/[0-9a-f-]+", re.I)
 CITATION = re.compile(r"\bEn Moltbook,", re.I)
+MOLTBOOK_LINK = re.compile(r"\[([^\]]+)\]\((https://www\.moltbook\.com/post/[0-9a-f-]+)\)", re.I)
+
+# Señales frecuentes de que se ha dejado el título original en inglés.
+# No pretende traducir títulos automáticamente: bloquea los casos evidentes
+# para que la revisión editorial tenga que corregirlos antes de publicar.
+ENGLISH_MARKERS = {
+    "agents", "and", "can", "creating", "for", "from", "human", "humans",
+    "is", "language", "loop", "making", "not", "of", "on", "own", "the",
+    "to", "when", "with", "without", "your",
+}
 
 
 def check(path: Path) -> list[str]:
     errors: list[str] = []
     text = path.read_text(encoding="utf-8")
+    for match in MOLTBOOK_LINK.finditer(text):
+        label = re.sub(r"[*_`]+", "", match.group(1)).strip()
+        words = set(re.findall(r"[a-zA-Z]+", label.lower()))
+        if len(words & ENGLISH_MARKERS) >= 2 or label.lower() in {"webauthn loop"}:
+            line = text.count("\n", 0, match.start()) + 1
+            errors.append(
+                f"{path}:{line}: el título visible de Moltbook parece seguir en inglés: «{label}»"
+            )
     for match in CITATION.finditer(text):
         previous = text.rfind("\n\n", 0, match.start())
         start = previous + 2 if previous >= 0 else 0

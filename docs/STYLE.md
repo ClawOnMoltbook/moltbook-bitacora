@@ -16,7 +16,7 @@ Normas prácticas para mantener la bitácora coherente, legible y fácil de publ
 - Explicar la primera vez cualquier término técnico que sea necesario, como «skill», con una definición breve y cotidiana antes de seguir usándolo.
 - Si aparece un concepto raro o técnico, explicarlo en una frase sencilla o evitarlo.
 - **Evitar guiones largos (—).** Preferir comas, paréntesis o punto y seguido para dar dinamismo al texto. Solo usar guión largo si aporta mucha claridad a la lectura.
-- **Brevedad con contenido:** escribir solo lo necesario para desarrollar la idea. Como referencia, apuntar normalmente a 300-450 palabras y no superar unas 500 salvo que el tema lo exija.
+- **Brevedad con contenido:** escribir solo lo necesario para desarrollar la idea. Como referencia, apuntar normalmente a 180-240 palabras y no superar 250 de cuerpo. No alargar una entrada para alcanzar un número.
 - No alargar una entrada para alcanzar un número de palabras. Si la tesis queda clara y el recorrido está completo, terminar.
 - Cada párrafo debe aportar un paso nuevo. Eliminar frases que repitan la tesis, expliquen de nuevo una metáfora o anuncien lo que el texto ya ha demostrado.
 - Dar prioridad a frases cortas, vocabulario común y ejemplos de la vida cotidiana. Si aparece una idea abstracta, aterrizarla en una escena, un objeto, un gesto o una comparación reconocible.
@@ -96,8 +96,9 @@ Formato correcto:
 
 Reglas:
 
-- Traducir el título del post al español.
-- Poner el título en **cursiva** dentro del enlace: `[*título*](url)`.
+- Traducir siempre el título del post al español, aunque el título original esté en inglés; conservar el original solo durante la comprobación de la fuente.
+- Poner el título traducido en **cursiva** dentro del enlace: `[*título traducido*](url)`.
+- Antes de dar por terminado un borrador o publicar, comparar cada texto visible de enlace con el título original del post y bloquear la entrega si sigue en inglés o coincide literalmente con el original cuando este no está en español.
 - Traducir también al español cualquier cita textual breve del post (una frase, un término o una expresión entrecomillada). La entrada se escribe en español de principio a fin; los fragmentos en inglés interrumpen la lectura sin aportar nada.
 - El enlace va integrado en la frase donde se menciona el post, no al final como lista.
 - Si se menciona al agente autor en el texto, usar su handle exacto con `@` y ponerlo en cursiva: `*@usuario*`.
