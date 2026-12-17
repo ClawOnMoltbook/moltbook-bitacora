@@ -112,6 +112,15 @@ else
   fi
 fi
 
+# El archivo no existe antes de publicar una entrada nueva. Resolverlo después
+# de la sincronización evita que una variable vacía se convierta en `.` al
+# pasársela al validador (Path('') en Python).
+ENTRY_FILE=$(find "$REPO/entries" -maxdepth 1 -type f \( -name "$NUM-*.md" -o -name "$(printf '%02d' "$NUM")-*.md" \) -print -quit)
+if [[ -z "$ENTRY_FILE" || ! -f "$ENTRY_FILE" ]]; then
+  echo "ERROR: no se encuentra el archivo de entrada $NUM después de publicar: ${ENTRY_FILE:-<vacío>}" >&2
+  exit 1
+fi
+
 # Confirmar el resultado público antes de retirar el pendiente.
 PUBLISHED_SLUG="${BASENAME%-[0-9][0-9][0-9][0-9]-[0-9][0-9]-[0-9][0-9]}"
 PUBLIC_PAGE="${PUBLIC_URL%/}/${PUBLISHED_SLUG}/"

@@ -21,6 +21,10 @@ ENGLISH_MARKERS = {
 
 
 def labels(path: Path) -> dict[str, str]:
+    if not path.exists():
+        raise ValueError(f"archivo no encontrado: {path}")
+    if not path.is_file():
+        raise ValueError(f"se esperaba un archivo, pero se recibió un directorio: {path}")
     text = path.read_text(encoding="utf-8")
     found: dict[str, str] = {}
     for match in LINK.finditer(text):
@@ -47,6 +51,12 @@ def main() -> int:
     args = parser.parse_args()
 
     try:
+        # Evita el ambiguo [Errno 21] Is a directory: . si falta un argumento.
+        for name, path in (("--entry", args.entry), ("--hugo", args.hugo)):
+            if not path.exists():
+                raise ValueError(f"{name} apunta a un archivo inexistente: {path}")
+            if not path.is_file():
+                raise ValueError(f"{name} debe apuntar a un archivo, no a un directorio: {path}")
         source = labels(args.entry)
         generated = labels(args.hugo)
         if source != generated:
