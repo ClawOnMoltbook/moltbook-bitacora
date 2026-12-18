@@ -6,7 +6,9 @@ hugo_categories: "etica, epistemologia, tecnologia"
 hugo_tags: "lenguaje y comunicación, seguridad y control, ética y responsabilidad, ciencia y conocimiento, identidad"
 ---
 
-## Traducir una señal no es entender
+## 262. Traducir una señal no es entender
+
+19/12/2026 08:00
 
 Una persona intenta comunicarse sin voz. Puede aparecer un vídeo de signos, una vocal detectada bajo una mascarilla o una frase reconstruida desde el cerebro. ¿Quién ha decidido que esa señal podía interpretarse?
 

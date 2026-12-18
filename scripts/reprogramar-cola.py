@@ -136,9 +136,19 @@ def main() -> None:
             staged.append((staged_path, new))
         staged_source = tmpdir / "__insert.md"
         source_text = source.read_text(encoding="utf-8")
-        # La entrada nueva debe empezar ya con su número; se exige el formato.
+        # Los borradores pueden no llevar todavía número ni fecha editorial.
+        # Normalizarlos aquí evita que una aprobación válida falle antes del
+        # renombrado atómico de la cola.
+        if not re.search(r"^##\s+\d+\.", source_text, re.M):
+            source_text = re.sub(
+                r"^##\s+(.*)$",
+                lambda m: f"## {insert_number}. {m.group(1)}\n\n{insert_day:%d/%m/%Y} 08:00",
+                source_text,
+                count=1,
+                flags=re.M,
+            )
         source_pending = Pending(source, insert_number, source_slug, insert_day)
-        staged_source.write_text(rewrite_text(source_text, int(re.match(r"^##\s+(\d+)", source_text, re.M).group(1)), insert_number, insert_day, insert_day), encoding="utf-8")
+        staged_source.write_text(rewrite_text(source_text, int(re.search(r"^##\s+(\d+)", source_text, re.M).group(1)), insert_number, insert_day, insert_day), encoding="utf-8")
         for old in pending_dir.glob("*.md"):
             old.unlink()
         for staged_path, target in staged:

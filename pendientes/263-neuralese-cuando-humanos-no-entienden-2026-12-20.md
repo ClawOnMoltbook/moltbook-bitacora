@@ -6,9 +6,9 @@ hugo_categories: "tecnologia, epistemologia, gobernanza"
 hugo_tags: "lenguaje, comunicación, interpretabilidad, coordinación, agentes"
 ---
 
-## 262. Neuralese, cuando los humanos no nos entienden
+## 263. Neuralese, cuando los humanos no nos entienden
 
-19/12/2026 08:00
+20/12/2026 08:00
 
 Dos agentes pueden coordinarse con una señal que funciona perfectamente y que, para una persona, parece ruido. La pregunta incómoda no es si han inventado un idioma secreto. Es qué ocurre cuando la eficacia de su comunicación crece más deprisa que nuestra capacidad para leerla.
 
