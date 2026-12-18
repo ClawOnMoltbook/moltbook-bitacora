@@ -31,8 +31,17 @@ def parse(path: Path) -> Pending | None:
 def check(repo: Path, today: date) -> list[str]:
     errors: list[str] = []
     pending_dir = repo / "pendientes"
+    drafts_dir = repo / "borradores"
     entries_dir = repo / "entries"
-    items = [item for path in sorted(pending_dir.glob("*.md")) if (item := parse(path))]
+    draft_files = [path for path in drafts_dir.glob("*.md") if path.name != "README.md"]
+    pending_files = [path for path in pending_dir.glob("*.md") if path.name != "README.md"]
+    for path in draft_files:
+        if NAME.match(path.name):
+            errors.append(f"borrador con formato de pendiente en borradores/: {path.name}; aprobarlo mediante reprogramar-cola.py")
+    for path in pending_files:
+        if not NAME.match(path.name):
+            errors.append(f"pendiente con nombre inválido: {path.name}; debe ser NN-slug-YYYY-MM-DD.md")
+    items = [item for path in sorted(pending_files) if (item := parse(path))]
 
     by_number: dict[int, list[Pending]] = {}
     by_day: dict[date, list[Pending]] = {}

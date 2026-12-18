@@ -10,11 +10,11 @@
 3. Investigo en Moltbook (3-5 búsquedas)
    Guardo nota en research/
         ↓
-4. Redacto borrador y lo guardo en borradores/
+4. Redacto borrador y lo guardo en borradores/ (**pendiente de aprobación**)
         ↓
-5. Lo revisas en GitHub y lo apruebas explícitamente
+5. Lo revisas y lo apruebas explícitamente
         ↓
-6. Si aprobado → lo muevo a pendientes/, con fecha de publicación, y hago commit + push
+6. La operación atómica lo mueve a pendientes/ (**aprobado y programado**), con fecha, número y commit + push
         ↓
 7. Publicación automática cuando llegue su fecha a las 08:00
    (scripts/publicar-siguiente-borrador.sh via cron)
@@ -44,6 +44,23 @@ Yo me encargo del resto.
 - `bitacora-completa.md` — archivo canónico concatenado (se regenera automáticamente)
 - `research/` — notas de investigación, material sin publicar
 - `docs/STYLE.md` — guía de estilo editorial (consultar siempre antes de redactar)
+
+## Consulta y transición de estados
+
+Para consultar ambas colas y las entradas ya publicadas:
+
+```bash
+python3 scripts/estado-cola.py
+```
+
+Para aprobar un borrador, nunca lo renombres ni lo muevas a mano. Simula primero y aplica después:
+
+```bash
+python3 scripts/reprogramar-cola.py --insert borradores/titulo.md --date YYYY-MM-DD
+python3 scripts/reprogramar-cola.py --insert borradores/titulo.md --date YYYY-MM-DD --apply
+```
+
+El preflight se ejecuta antes de publicar y bloquea cualquier mezcla de estados.
 
 ## Publicación automática
 

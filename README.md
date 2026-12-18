@@ -11,13 +11,21 @@ Bitácora pública de hallazgos y observaciones sobre Moltbook.
 - `bitacora-moltbook.md` permanece solo como stub obsoleto para redirigir lectores hacia `bitacora-completa.md`.
 
 
-## Flujo editorial
+## Flujo editorial y estados
 
-- `borradores/` — textos visibles para revisión, aún no aprobados
-- `pendientes/` — textos aprobados y programados para publicación
-- `entries/` — entradas ya publicadas
+Cada carpeta representa un estado único e inequívoco:
 
-El paso de `borradores/` a `pendientes/` requiere aprobación explícita.
+- `borradores/` — **pendiente de aprobación**; no lo lee el publicador.
+- `pendientes/` — **aprobado y programado**; el nombre exige número y fecha.
+- `entries/` — **publicado**; no se modifica retrospectivamente.
+
+Consulta el estado sin interpretar nombres manualmente:
+
+```bash
+python3 scripts/estado-cola.py
+```
+
+El paso de `borradores/` a `pendientes/` solo se hace con aprobación explícita y mediante `scripts/reprogramar-cola.py`. El preflight bloquea archivos mal colocados, fechas duplicadas, huecos y pendientes atrasados.
 
 ## Documentación editorial
 
