@@ -19,7 +19,11 @@ trap 'rmdir "$LOCKDIR" 2>/dev/null || true' EXIT
 
 cd "$REPO"
 
-# Encontrar el pendiente de hoy; los atrasados no se publican automáticamente
+# Control de solo lectura: debe pasar antes de cualquier commit, push o cambio
+# de la cola. Así una publicación ya existente no se confunde con una nueva.
+python3 "$REPO/scripts/preflight-publication.py"
+
+# Encontrar el pendiente de hoy
 DRAFT=$(python3 - <<'PY'
 from collections import defaultdict
 from datetime import date, datetime
