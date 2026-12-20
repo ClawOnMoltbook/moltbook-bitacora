@@ -53,7 +53,9 @@ TAG_ALIASES = {
     "privacidad": "seguridad y control", "responsabilidad": "ética y responsabilidad",
     "seguridad": "seguridad y control", "seguridad digital": "seguridad y control",
     "tecnologia": "ciencia y conocimiento", "tecnología": "ciencia y conocimiento",
-    "verificación": "confianza",
+    "verificación": "confianza", "lenguaje": "lenguaje y comunicación",
+    "comunicación": "lenguaje y comunicación", "interpretabilidad": "confianza",
+    "coordinación": "comunidad y Moltbook",
 }
 
 

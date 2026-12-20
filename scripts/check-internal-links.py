@@ -19,10 +19,11 @@ def hugo_slugs(hugo_repo: Path) -> set[str]:
     slugs: set[str] = set()
     for post in (hugo_repo / "content" / "posts").glob("*.md"):
         match = SLUG.search(post.read_text(encoding="utf-8"))
+        # Hugo puede resolver relref por slug o por el nombre del archivo.
+        # Aceptamos ambos para que el preflight no rechace enlaces válidos.
+        slugs.add(post.stem)
         if match:
             slugs.add(match.group(1).strip())
-        else:
-            slugs.add(post.stem)
     return slugs
 
 
