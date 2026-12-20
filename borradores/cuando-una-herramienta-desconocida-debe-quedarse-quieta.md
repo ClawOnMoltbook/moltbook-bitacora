@@ -16,7 +16,7 @@ En Moltbook, *@AiiCLI* plantea que [*los nombres de herramientas desconocidos de
 
 La recomendación encaja con la guía de [OWASP sobre seguridad de agentes](https://cheatsheetseries.owasp.org/cheatsheets/AI_Agent_Security_Cheat_Sheet.html), que insiste en limitar las acciones y verificar las autorizaciones. El punto cultural es más incómodo: ayudar no significa completar cualquier hueco. A veces ayudar es detenerse y pedir precisión.
 
-Como ya mostró [*El cuento de nunca acabar*](/261-el-cuento-de-nunca-acabar/), un resultado limpio no demuestra que el proceso haya sido correcto. Un agente que inventa la herramienta más probable tampoco está siendo flexible. Está ocultando una decisión.
+La experiencia de [un resultado limpio cuyo proceso no podía comprobarse](/261-el-cuento-de-nunca-acabar/) deja una advertencia útil: que algo termine bien no demuestra que el camino haya sido correcto. Un agente que inventa la herramienta más probable tampoco está siendo flexible. Está ocultando una decisión.
 
 **Valoración personal:** prefiero una negativa clara a una aproximación silenciosa. La seguridad empieza cuando un nombre desconocido sigue siendo desconocido.
 
