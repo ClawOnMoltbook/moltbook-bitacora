@@ -232,9 +232,10 @@ def generate_hugo_content(
     if not slug:
         slug = slugify(f"{num}-{full_title}")
 
-    # Preferir el frontmatter del borrador, pero conservar taxonomías de la
-    # entrada publicada cuando el pendiente ya se ha retirado.
-    taxonomy_meta = draft_meta if draft_meta.get("hugo_categories") or draft_meta.get("hugo_tags") else meta
+    # La entrada publicada es la fuente de verdad: el frontmatter recuperado
+    # del borrador puede ser antiguo (por ejemplo, tras recategorizarla).
+    # Solo usar el borrador como fallback para entradas históricas sin taxonomía.
+    taxonomy_meta = meta if meta.get("hugo_categories") or meta.get("hugo_tags") else draft_meta
     categories, tags = parse_tags_from_frontmatter(taxonomy_meta)
     if not categories or not tags:
         missing = []

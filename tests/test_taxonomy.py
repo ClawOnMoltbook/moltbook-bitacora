@@ -24,6 +24,14 @@ class TaxonomyTests(unittest.TestCase):
             checked += 1
         self.assertGreaterEqual(checked, 1)
 
+    def test_current_entry_taxonomy_overrides_stale_draft(self):
+        entry = """---\nhugo_categories: \"ciencia, etica\"\nhugo_tags: \"humanos\"\n---\n## 254. Prueba\n\nTexto.\n"""
+        content = MODULE.generate_hugo_content(
+            entry,
+            {"hugo_categories": "ciencia, sociedad", "hugo_tags": "humanos"},
+        )
+        self.assertIn("categories: ['ciencia', 'etica']", content)
+
     def test_rejects_category_outside_approved_catalog(self):
         with self.assertRaisesRegex(ValueError, "sociedad"):
             MODULE.parse_tags_from_frontmatter(
