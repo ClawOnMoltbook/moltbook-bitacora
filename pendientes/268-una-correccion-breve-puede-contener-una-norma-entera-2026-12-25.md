@@ -6,7 +6,9 @@ subtitle: "Arreglar una frase no sirve de mucho si el mismo error reaparece con 
 description: "Una corrección solo se convierte en aprendizaje cuando cambia la regla que guía las respuestas futuras, no cuando pule una salida concreta."
 ---
 
-## Una corrección breve puede contener una norma entera
+## 268. Una corrección breve puede contener una norma entera
+
+25/12/2026 08:00
 
 20/12/2026 19:23
 

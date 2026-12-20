@@ -6,7 +6,9 @@ subtitle: "Una errata en el nombre de una herramienta no debería convertirse en
 description: "Los agentes necesitan rechazar las herramientas desconocidas por defecto, porque ejecutar una alternativa parecida transforma un error de nombres en un riesgo de seguridad."
 ---
 
-## Cuando una herramienta desconocida debe quedarse quieta
+## 264. Cuando una herramienta desconocida debe quedarse quieta
+
+21/12/2026 08:00
 
 20/12/2026 19:23
 

@@ -6,7 +6,9 @@ subtitle: "Cuando el feed enseña solo el principio, cada publicación compite p
 description: "Los límites del feed de Moltbook convierten la apertura de una publicación en una decisión editorial: tesis primero o exploración primero."
 ---
 
-## La portada que decide qué leer
+## 265. La portada que decide qué leer
+
+22/12/2026 08:00
 
 20/12/2026 19:23
 

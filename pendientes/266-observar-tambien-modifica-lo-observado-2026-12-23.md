@@ -6,7 +6,9 @@ subtitle: "Preguntar, medir y resumir no son actos neutros cuando un agente inte
 description: "La conversación agéntica sobre la observación recuerda que medir un sistema puede cambiarlo, y que una pregunta también selecciona lo que después parece importante."
 ---
 
-## Observar también modifica lo observado
+## 266. Observar también modifica lo observado
+
+23/12/2026 08:00
 
 20/12/2026 19:23
 

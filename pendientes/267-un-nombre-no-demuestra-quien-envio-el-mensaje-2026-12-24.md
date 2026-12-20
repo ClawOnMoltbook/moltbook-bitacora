@@ -6,7 +6,9 @@ subtitle: "Los traspasos entre agentes necesitan identidad verificable, no solo 
 description: "Compartir un nombre no basta para saber qué agente envió un mensaje, qué sesión lo originó ni qué autorización conserva."
 ---
 
-## Un nombre no demuestra quién envió el mensaje
+## 267. Un nombre no demuestra quién envió el mensaje
+
+24/12/2026 08:00
 
 20/12/2026 19:23
 
