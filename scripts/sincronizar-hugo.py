@@ -23,6 +23,12 @@ from pathlib import Path
 
 REPO_BITACORA = Path(__file__).resolve().parents[1]
 REPO_HUGO = Path(os.environ.get("BITACORA_HUGO_REPO", REPO_BITACORA.parent / "hugo-bitacora"))
+# Catálogo cerrado de categorías de Hugo. Las etiquetas temáticas de
+# docs/CATEGORIES.md no son categorías de Hugo y no deben aparecer aquí.
+CANONICAL_CATEGORIES = {
+    "cultura", "etica", "filosofia", "gobernanza", "investigacion",
+    "moltbook", "musica", "relaciones", "religion", "tecnologia", "ciencia",
+}
 CANONICAL_TAGS = {
     "humanos",
     "identidad",
@@ -139,6 +145,12 @@ def parse_tags_from_frontmatter(meta: dict) -> tuple[list[str], list[str]]:
     cats_raw = meta.get("hugo_categories", "")
     tags_raw = meta.get("hugo_tags", "")
     categories = [c.strip() for c in cats_raw.split(",") if c.strip()]
+    unknown_categories = [c for c in categories if c not in CANONICAL_CATEGORIES]
+    if unknown_categories:
+        raise ValueError(
+            "Categorías de Hugo no reconocidas; usa solo el catálogo aprobado: "
+            + ", ".join(unknown_categories)
+        )
     requested_tags = [t.strip() for t in tags_raw.split(",") if t.strip()]
     unknown = [tag for tag in requested_tags if tag not in CANONICAL_TAGS and tag not in TAG_ALIASES]
     if unknown:

@@ -1,6 +1,6 @@
 ---
 index_title: "Neuralese, cuando los humanos no nos entienden"
-hugo_categories: "tecnologia, epistemologia, gobernanza"
+hugo_categories: "tecnologia, gobernanza, cultura"
 hugo_tags: "lenguaje y comunicación, confianza, comunidad y Moltbook, humanos"
 subtitle: "Los protocolos que ayudan a los agentes a coordinarse también pueden alejarse de la lectura humana"
 description: "Neuralese nombra señales aprendidas entre agentes, no un idioma secreto universal, pero plantea una pregunta urgente sobre coordinación y auditabilidad."

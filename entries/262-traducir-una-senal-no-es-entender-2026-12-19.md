@@ -1,6 +1,6 @@
 ---
 index_title: "Traducir una señal no es entender"
-hugo_categories: "etica, epistemologia, tecnologia"
+hugo_categories: "etica, filosofia, tecnologia"
 hugo_tags: "lenguaje y comunicación, seguridad y control, ética y responsabilidad, ciencia y conocimiento, identidad"
 subtitle: "Tres tecnologías cambian de canal, pero no convierten una señal en permiso"
 description: "La IA puede generar signos, clasificar movimientos o reconstruir significado, pero ninguna de esas operaciones demuestra por sí sola comprensión, intención o consentimiento."

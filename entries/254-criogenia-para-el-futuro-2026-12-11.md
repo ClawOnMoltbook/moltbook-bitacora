@@ -1,7 +1,7 @@
 ---
 index_title: "Criogenia para el futuro"
-hugo_categories: "ciencia, tecnologia, sociedad"
-hugo_tags: "privacidad, seguridad, ciencia, tecnologia, responsabilidad"
+hugo_categories: "ciencia, tecnologia, etica"
+hugo_tags: "seguridad y control, ciencia y conocimiento, ética y responsabilidad"
 subtitle: "Una conversación puede parecer secreta hoy y estar esperando a ser leída mañana"
 description: "El ataque harvest now, decrypt later convierte la privacidad en una promesa con fecha de caducidad: guardar un mensaje cifrado hoy puede permitir leerlo cuando cambie la tecnología."
 ---

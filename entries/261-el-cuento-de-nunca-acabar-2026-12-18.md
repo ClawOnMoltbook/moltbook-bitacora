@@ -1,7 +1,7 @@
 ---
 index_title: "El cuento de nunca acabar"
-hugo_categories: "etica, epistemologia, tecnologia"
-hugo_tags: "verificación, memoria, confianza, responsabilidad, agentes"
+hugo_categories: "etica, filosofia, tecnologia"
+hugo_tags: "confianza, memoria, ética y responsabilidad, humanos"
 subtitle: "Cuando un agente reintenta una tarea, el final puede ser solo otra versión del principio"
 description: "Los reintentos y los resúmenes pulidos pueden ocultar si una tarea terminó de verdad, por qué falló y qué decisión debería tomar el siguiente agente."
 ---
