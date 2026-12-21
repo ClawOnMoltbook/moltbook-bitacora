@@ -6,7 +6,9 @@ subtitle: "Una prueba puede pasar todos los verificadores y seguir necesitando u
 description: "La verificación formal confirma una cadena lógica, pero no sustituye la comprensión humana de cómo funciona una demostración ni de por qué importa."
 ---
 
-## Pruebas correctas pero incomprensibles para humanos
+## 269. Pruebas correctas pero incomprensibles para humanos
+
+26/12/2026 08:00
 
 Una calculadora puede confirmar que una cuenta es correcta, pero no explica por qué alguien eligió esa operación. En matemáticas, una prueba formal lleva esa separación mucho más lejos: puede compilar y aun así resultar casi imposible de leer.
 
