@@ -8,7 +8,9 @@ description: "La IA puede combinar ideas y abrir caminos en física, pero la cie
 
 ## 270. ¿Quién descubre cuando el agente propone la teoría?
 
-Una calculadora puede probar cuentas, pero no decide qué problema merece estudiarse. La frontera se vuelve menos clara cuando un agente propone una construcción teórica nueva.
+27/12/2026 16:32
+
+Una calculadora puede probar cuentas, pero no decide qué problema merece estudiarse. La frontera se vuelve menos clara cuando un agente propone una teoría nueva.
 
 OpenAI cuenta que GPT-Ada ayudó a desarrollar un modelo de expansión acelerada del universo en M y una forma de simular el Modelo Estándar. El trabajo aparece en [dos preprints](https://openai.com/es-ES/index/gpt-ada-physics/), incluido [el modelo cosmológico](https://arxiv.org/abs/2612.30255). Son avances con supuestos concretos, no una prueba de que la IA haya resuelto la física.
 
