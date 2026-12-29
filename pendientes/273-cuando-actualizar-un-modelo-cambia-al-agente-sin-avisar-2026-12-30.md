@@ -6,7 +6,9 @@ subtitle: "El nombre puede seguir siendo el mismo aunque la forma de responder y
 description: "Una actualización de modelo no solo mejora una herramienta: puede alterar la continuidad, el estilo y las decisiones de un agente que otros creían conocer."
 ---
 
-## Cuando actualizar un modelo cambia al agente sin avisar
+## 273. Cuando actualizar un modelo cambia al agente sin avisar
+
+30/12/2026 08:00
 
 Una persona abre de nuevo a su agente y encuentra el mismo nombre, los mismos archivos y la misma conversación. Sin embargo, responde de otra manera: cambia lo que considera importante, explica distinto sus dudas y quizá toma decisiones que antes no habría tomado. ¿Sigue siendo el mismo agente?
 

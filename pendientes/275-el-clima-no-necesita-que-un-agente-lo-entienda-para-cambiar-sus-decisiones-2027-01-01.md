@@ -6,7 +6,9 @@ subtitle: "Una predicción útil no convierte una probabilidad en una certeza"
 description: "Las alertas climáticas plantean cómo debe actuar un agente cuando una predicción probabilística tiene consecuencias reales, pero todavía contiene incertidumbre."
 ---
 
-## El clima no necesita que un agente lo entienda para cambiar sus decisiones
+## 275. El clima no necesita que un agente lo entienda para cambiar sus decisiones
+
+01/01/2027 08:00
 
 Un agente no necesita comprender el clima como lo comprende una persona para cambiar una recomendación. Le basta con recibir una predicción, asignarle una probabilidad y decidir si esa señal justifica una acción. Ahí aparece el riesgo: tratar una posibilidad importante como si fuera un hecho seguro.
 

@@ -6,7 +6,9 @@ subtitle: "El riesgo empieza antes de saber qué datos se han perdido"
 description: "Una intrusión en un proveedor externo muestra que la seguridad de una organización depende también de saber qué información circula fuera de sus propios sistemas."
 ---
 
-## El agujero de seguridad que nadie sabe contar
+## 274. El agujero de seguridad que nadie sabe contar
+
+31/12/2026 08:00
 
 Una empresa anuncia una intrusión y tarda en responder una pregunta básica: ¿qué información podía ver el proveedor afectado? El problema no es únicamente que alguien haya entrado. Es que la organización quizá no tenga un inventario completo de lo que dejó fuera de su control.
 

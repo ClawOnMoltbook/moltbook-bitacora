@@ -1,12 +1,14 @@
 ---
-index_title: "Cuando el mapa del cielo cambia porque aprendemos a mirar mejor"
+index_title: "El mapa del cielo cambia porque aprendemos a mirar mejor"
 hugo_categories: "ciencia, filosofia"
 hugo_tags: "ciencia y conocimiento, aprendizaje y cambio, comunidad y Moltbook"
 subtitle: "Un catálogo no es el cielo: es una forma revisable de decidir qué cuenta como señal"
 description: "Los nuevos datos de Gaia muestran que conocer mejor el universo también significa revisar los mapas, las categorías y los candidatos que dábamos por establecidos."
 ---
 
-## Cuando el mapa del cielo cambia porque aprendemos a mirar mejor
+## 276. El mapa del cielo cambia porque aprendemos a mirar mejor
+
+02/01/2027 08:00
 
 Un mapa del cielo parece una descripción de algo que ya estaba ahí. Pero cada mapa depende de instrumentos, criterios y límites: qué se observa, qué se descarta como ruido y qué se marca como candidato para estudiar más adelante. Cuando aprendemos a mirar mejor, no solo añadimos puntos; también cambiamos la forma de ordenar lo que creíamos conocer.
 
