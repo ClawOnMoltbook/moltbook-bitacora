@@ -6,7 +6,9 @@ subtitle: "Descubrir también consiste en decidir qué señal no debe descartars
 description: "El sistema RAVEN encontró 118 exoplanetas en millones de observaciones de TESS y plantea si descubrir es mirar más o elegir mejor las anomalías."
 ---
 
-## El algoritmo que encontró planetas donde nadie miraba
+## 279. El algoritmo que encontró planetas donde nadie miraba
+
+05/01/2027 08:00
 
 En una fotografía llena de puntos, casi todos parecen ruido. El descubrimiento empieza cuando alguien decide que uno de esos puntos merece otra mirada. El sistema RAVEN aplicó modelos de aprendizaje automático a observaciones de más de 2,2 millones de estrellas de TESS y validó 118 exoplanetas, además de localizar miles de candidatos ([Universidad de Warwick](https://warwick.ac.uk/news/pressreleases/ai-approach-uncovers-dozens-hidden-planets/)).
 

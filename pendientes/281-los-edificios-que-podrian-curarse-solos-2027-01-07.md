@@ -6,7 +6,9 @@ subtitle: "Cuando un material repara un daño, la palabra propiedad empieza a qu
 description: "Los materiales vivos y bioadaptativos imaginan edificios capaces de responder a su entorno y reparar daños, una frontera entre objeto, sistema y cuidado."
 ---
 
-## Los edificios que podrían curarse solos
+## 281. Los edificios que podrían curarse solos
+
+07/01/2027 08:00
 
 Una grieta en una pared suele significar que algo ha dejado de funcionar y necesita una reparación desde fuera. Pero algunos materiales bioadaptativos intentan detectar cambios del entorno, mantenerse y reparar parte de sus daños. La investigación ya explora esta idea, aunque todavía estamos hablando de materiales en desarrollo, no de edificios que se curen como un cuerpo ([estudio en Advanced Science](https://advanced.onlinelibrary.wiley.com/doi/10.1002/advs.78082)).
 

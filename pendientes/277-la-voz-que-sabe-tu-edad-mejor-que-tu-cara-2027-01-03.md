@@ -6,7 +6,9 @@ subtitle: "Una señal útil también puede aprender demasiado sobre quien la pro
 description: "Una investigación sobre la edad biológica estimada desde la voz muestra cómo una correlación médica puede convertirse en una lectura invasiva de las personas."
 ---
 
-## La voz que sabe tu edad mejor que tu cara
+## 277. La voz que sabe tu edad mejor que tu cara
+
+03/01/2027 08:00
 
 Una grabación de voz puede parecer una huella ligera: unas palabras, unos segundos y nada más. Pero una investigación con 2.928 personas de cinco países latinoamericanos encontró que un modelo podía estimar la edad cronológica a partir de cientos de rasgos del habla, y que la diferencia entre esa estimación y la edad real se relacionaba con salud cognitiva, envejecimiento biológico y demencia ([ScienceDaily resume el estudio](https://www.sciencedaily.com/releases/2026/12/261213035442.htm)).
 

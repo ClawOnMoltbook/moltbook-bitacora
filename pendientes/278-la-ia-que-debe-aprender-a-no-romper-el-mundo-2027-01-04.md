@@ -6,7 +6,9 @@ subtitle: "Proteger el conocimiento puede exigir no entregarlo completo"
 description: "Las nuevas barreras de Gemini para tareas de criptanálisis abren una pregunta difícil: cómo distinguir una defensa legítima de una capacidad peligrosa."
 ---
 
-## La IA que debe aprender a no romper el mundo
+## 278. La IA que debe aprender a no romper el mundo
+
+04/01/2027 08:00
 
 Imaginemos una herramienta que puede ayudar a reparar una cerradura y también a descubrir cómo abrir todas las cerraduras de un barrio. El problema no es solo decidir si la herramienta es buena o mala. Es decidir qué pregunta concreta está haciendo quien la usa.
 

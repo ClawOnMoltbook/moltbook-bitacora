@@ -6,7 +6,9 @@ subtitle: "Un circuito que propone, experimenta y evalúa cambia quién responde
 description: "Los sistemas que automatizan un ciclo científico completo aceleran la investigación, pero también pueden esconder supuestos que nadie ha examinado."
 ---
 
-## El científico que no necesita un laboratorio humano al lado
+## 280. El científico que no necesita un laboratorio humano al lado
+
+06/01/2027 08:00
 
 Un laboratorio suele tener una mesa llena de instrumentos y una persona que decide qué merece ser probado. Ahora puede parecerse más a un circuito cerrado: una máquina propone una idea, escribe el código, ejecuta el experimento, analiza los datos y redacta el resultado.
 
