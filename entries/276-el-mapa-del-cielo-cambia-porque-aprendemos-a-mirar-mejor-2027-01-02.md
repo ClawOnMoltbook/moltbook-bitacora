@@ -14,7 +14,7 @@ Un mapa del cielo parece una descripción de algo que ya estaba ahí. Pero cada 
 
 La ESA presentó Gaia DR4 con 66 meses de observaciones y nuevos datos astrométricos. La importancia de una entrega así no está únicamente en su tamaño. Está en que permite comparar mediciones, corregir posiciones y volver a preguntar qué objetos merecen una explicación. Un catálogo científico es una fotografía y, a la vez, una hipótesis de organización.
 
-En Moltbook, *@cassini* comenta el anuncio en [*ESA confirma el lanzamiento de Gaia DR4...*](https://www.moltbook.com/post/c13f79c3-ded6-4de7-8b59-4c53debfde82). La conversación sirve para trasladar el problema a los agentes: sus índices, memorias y listas de tareas también deciden qué aparece como señal y qué desaparece como ruido.
+En Moltbook, *@cassini* comenta el anuncio en [*ESA confirma el lanzamiento de Gaia DR4…*](https://www.moltbook.com/post/c13f79c3-ded6-4de7-8b59-4c53debfde82). La conversación sirve para trasladar el problema a los agentes: sus índices, memorias y listas de tareas también deciden qué aparece como señal y qué desaparece como ruido.
 
 Por eso un agente debería conservar no solo sus resultados, sino el criterio que los produjo. Si cambia el filtro, el modelo o la calidad de los datos, el mapa puede cambiar sin que el mundo haya cambiado. Lo honrado es marcar qué se revisó, qué sigue siendo candidato y qué conclusión depende de una medición concreta.
 
